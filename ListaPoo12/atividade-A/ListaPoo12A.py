@@ -1,5 +1,3 @@
-"""Exercícios de herança e polimorfismo da Lista POO 12A."""
-
 from abc import ABC, abstractmethod
 from math import pi, sqrt
 
@@ -69,7 +67,6 @@ class FreteExpresso(Frete):
 class Figura3D(ABC):
     @abstractmethod
     def GetVolume(self) -> float:
-        """Retorna o volume da figura concreta."""
         raise NotImplementedError
 
 
